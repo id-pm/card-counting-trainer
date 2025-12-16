@@ -4,6 +4,17 @@ Card Counting Trainer is a Unity-based training application designed to help pla
 
 The app provides real-time feedback, customizable counting systems, and detailed table state visualization, allowing users to train effectively under conditions close to real gameplay.
 
+## 🎮 Gameplay Preview
+<div align="center">
+  <video src="https://github.com/user-attachments/assets/986e9b98-8d8d-43f4-96da-bc39ca8eabc1"
+         width="800"
+         controls
+         autoplay
+         loop
+         muted>
+  </video>
+</div>
+
 ## 🔍 Project Overview
 - **Platform:** Android
 - **Engine:** Unity (2021.3.30f1)
